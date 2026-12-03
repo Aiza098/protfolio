@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aiza Faiz — UI/UX Designer &amp; Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="blossom-canvas" aria-hidden="true"></canvas>
+
+  <main class="viewport-shell">
+    <div class="portfolio-sheet">
+
+      <!-- Top Navigation Bar -->
+      <header class="top-bar">
+        <a href="#hello" class="brand-mark" data-target="hello">Aiza Faiz</a>
+
+        <nav class="primary-nav" aria-label="Primary Sections">
+          <button class="nav-tab is-active" data-target="hello" type="button">Main Portfolio</button>
+          <button class="nav-tab" data-target="skills" type="button">Skills &amp; Bio</button>
+          <button class="nav-tab" data-target="projects" type="button">Projects</button>
+          <button class="nav-tab" data-target="about" type="button">About</button>
+        </nav>
+
+        <div class="quick-actions" aria-label="Quick Contact Actions">
+          <button class="action-icon-btn" id="btn-quick-msg" type="button" title="Send a quick message">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="3"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <span class="badge-count" id="msg-badge">1</span>
+          </button>
+
+          <button class="action-icon-btn" id="btn-quick-call" type="button" title="Call or copy phone (+92 3175572023)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </button>
+
+          <button class="action-icon-btn" id="btn-quick-profile" type="button" title="View Skills &amp; Bio">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="10" r="3"/>
+              <path d="M7 20.66a8 8 0 0 1 10 0"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Live Feedback Toast -->
+      <div class="action-toast" id="action-toast" role="status" aria-live="polite"></div>
+
+      <!-- Main Two-Column Content Area -->
+      <div class="sheet-body">
+
+        <!-- Left Character Illustration with Fallen Cherry Blossoms & Graceful Side Petals -->
+        <aside class="portrait-column" aria-label="Portrait Illustration">
+          <svg class="natural-scatter-layer" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="petalGrad" cx="35%" cy="35%" r="70%">
+                <stop offset="0%" stop-color="#ffe7ef"/>
+                <stop offset="65%" stop-color="#f9b6cc"/>
+                <stop offset="100%" stop-color="#f28fb0"/>
+              </radialGradient>
+              <radialGradient id="petalGradLight" cx="40%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#fff1f6"/>
+                <stop offset="70%" stop-color="#fcc8d9"/>
+                <stop offset="100%" stop-color="#f59eb9"/>
+              </radialGradient>
+
+              <!-- Notched cherry blossom petal -->
+              <g id="blossom-petal">
+                <path d="M0,0 C-4.8,-4.5 -5.8,-12.5 -1.4,-12.2 L0,-9.8 L1.4,-12.2 C5.8,-12.5 4.8,-4.5 0,0 Z" fill="url(#petalGrad)" stroke="#3b2d31" stroke-width="0.9" stroke-linejoin="round"/>
+              </g>
+
+              <!-- Delicate 5-petal cherry blossom matching bouquet style -->
+              <g id="blossom-flower">
+                <path d="M0,-2 C-4.5,-6 -5.5,-13.5 -1.4,-13 L0,-10.8 L1.4,-13 C5.5,-13.5 4.5,-6 0,-2 Z" fill="url(#petalGrad)" stroke="#3b2d31" stroke-width="0.85" stroke-linejoin="round"/>
+                <g transform="rotate(72)">
+                  <path d="M0,-2 C-4.5,-6 -5.5,-13.5 -1.4,-13 L0,-10.8 L1.4,-13 C5.5,-13.5 4.5,-6 0,-2 Z" fill="url(#petalGrad)" stroke="#3b2d31" stroke-width="0.85" stroke-linejoin="round"/>
+                </g>
+                <g transform="rotate(144)">
+                  <path d="M0,-2 C-4.5,-6 -5.5,-13.5 -1.4,-13 L0,-10.8 L1.4,-13 C5.5,-13.5 4.5,-6 0,-2 Z" fill="url(#petalGrad)" stroke="#3b2d31" stroke-width="0.85" stroke-linejoin="round"/>
+                </g>
+                <g transform="rotate(216)">
+                  <path d="M0,-2 C-4.5,-6 -5.5,-13.5 -1.4,-13 L0,-10.8 L1.4,-13 C5.5,-13.5 4.5,-6 0,-2 Z" fill="url(#petalGrad)" stroke="#3b2d31" stroke-width="0.85" stroke-linejoin="round"/>
+                </g>
+                <g transform="rotate(288)">
+                  <path d="M0,-2 C-4.5,-6 -5.5,-13.5 -1.4,-13 L0,-10.8 L1.4,-13 C5.5,-13.5 4.5,-6 0,-2 Z" fill="url(#petalGrad)" stroke="#3b2d31" stroke-width="0.85" stroke-linejoin="round"/>
+                </g>
+                <line x1="0" y1="0" x2="0" y2="-4.2" stroke="#c85c7c" stroke-width="0.7" stroke-linecap="round"/>
+                <line x1="0" y1="0" x2="4" y2="-1.3" stroke="#c85c7c" stroke-width="0.7" stroke-linecap="round"/>
+                <line x1="0" y1="0" x2="2.5" y2="3.4" stroke="#c85c7c" stroke-width="0.7" stroke-linecap="round"/>
+                <line x1="0" y1="0" x2="-2.5" y2="3.4" stroke="#c85c7c" stroke-width="0.7" stroke-linecap="round"/>
+                <line x1="0" y1="0" x2="-4" y2="-1.3" stroke="#c85c7c" stroke-width="0.7" stroke-linecap="round"/>
+                <circle cx="0" cy="0" r="1.7" fill="#ffd97d" stroke="#3b2d31" stroke-width="0.6"/>
+              </g>
+            </defs>
+
+            <!-- Soft ground shadow beneath character & fallen blossoms -->
+            <ellipse cx="160" cy="390" rx="92" ry="9" fill="rgba(59, 45, 49, 0.08)"/>
+
+            <!-- Left side graceful drifting cherry blossom petals (no dots) -->
+            <use href="#blossom-petal" transform="translate(46, 186) rotate(-32) scale(0.95)"/>
+            <use href="#blossom-petal" transform="translate(36, 256) rotate(22) scale(0.82)"/>
+
+            <!-- Right side graceful drifting cherry blossom petals & tiny blossom (no dots) -->
+            <use href="#blossom-petal" transform="translate(274, 138) rotate(28) scale(0.82)"/>
+            <use href="#blossom-petal" transform="translate(282, 224) rotate(-24) scale(0.95)"/>
+            <use href="#blossom-flower" transform="translate(274, 298) rotate(18) scale(0.56)"/>
+
+            <!-- Fallen whole cherry blossoms & petals resting naturally at the bottom (around feet) -->
+            <use href="#blossom-flower" transform="translate(64, 376) rotate(-18) scale(0.95)"/>
+            <use href="#blossom-flower" transform="translate(96, 388) rotate(24) scale(0.76)"/>
+            <use href="#blossom-petal" transform="translate(118, 395) rotate(65) scale(0.85)"/>
+
+            <use href="#blossom-petal" transform="translate(203, 395) rotate(-58) scale(0.85)"/>
+            <use href="#blossom-flower" transform="translate(228, 385) rotate(14) scale(0.9)"/>
+            <use href="#blossom-flower" transform="translate(258, 372) rotate(-28) scale(0.74)"/>
+            <use href="#blossom-petal" transform="translate(245, 396) rotate(48) scale(0.75)"/>
+          </svg>
+
+          <img
+            src="images/avatar.png"
+            alt="Aiza Faiz holding a bouquet of pink cherry blossoms"
+            class="portrait-art"
+          />
+        </aside>
+
+        <!-- Right Dynamic Views -->
+        <section class="view-column">
+
+          <!-- View 1: Say Hello -->
+          <div class="view-pane is-visible" id="view-hello">
+            <span class="eyebrow-tag">UI/UX Designer &amp; Software Engineer</span>
+            <h1 class="display-title">Say Hello!</h1>
+            <p class="lead-paragraph">
+              I’m <strong>Aiza Faiz</strong> — a BS Software Engineering graduate from Virtual University of Pakistan (2025). I craft thoughtful, human-centered digital interfaces and full-stack web experiences.
+            </p>
+            <div class="hero-cta-row">
+              <button class="btn-primary" id="btn-say-hey" type="button">Say hey!</button>
+              <button class="btn-secondary" id="btn-explore-work" type="button">Explore Work</button>
+            </div>
+          </div>
+
+          <!-- View 2: Skills & Languages -->
+          <div class="view-pane" id="view-skills">
+            <h2 class="section-heading">Skills &amp; Languages</h2>
+            <p class="section-intro">
+              Specialized in user-centric interfaces, interactive prototyping, MERN stack, AI-assisted development, graphic design, and motion animation.
+            </p>
+
+            <div class="skills-editorial-grid">
+              <div class="skill-block reveal-item">
+                <h3>UI/UX &amp; Visual Design</h3>
+                <p>UI/UX Prototyping, Wireframing, User-Centric Design, Graphic Design, Video Editing &amp; Animation</p>
+              </div>
+
+              <div class="skill-block reveal-item">
+                <h3>Web &amp; AI Engineering</h3>
+                <p>Full Stack MERN, AI Agents, AI-Assisted Software Development, MS Office Suite</p>
+              </div>
+
+              <div class="skill-block reveal-item">
+                <h3>Certifications (3 Months)</h3>
+                <p>UI/UX Design (Ehsas Lab &amp; DigiSkills), Graphic Designing, Animation, Freelancing Mastery &amp; Soft Skills</p>
+              </div>
+
+              <div class="skill-block reveal-item">
+                <h3>Languages</h3>
+                <p>Urdu (Native) &bull; English (Fluent) &bull; German (A1 Level)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- View 3: Selected Projects -->
+          <div class="view-pane" id="view-projects">
+            <h2 class="section-heading">Selected Projects</h2>
+            <div class="projects-stack">
+              <article class="project-entry reveal-item">
+                <span class="project-index">01</span>
+                <div class="project-details">
+                  <h3>Full Stack Development with MERN &amp; AI Agents</h3>
+                  <p>Responsive web applications built with React, Node.js, MongoDB, and intelligent AI-assisted workflows.</p>
+                </div>
+              </article>
+
+              <article class="project-entry reveal-item">
+                <span class="project-index">02</span>
+                <div class="project-details">
+                  <h3>UI/UX Design &amp; Interactive Wireframing</h3>
+                  <p>High-fidelity prototypes and intuitive user flows crafted through Ehsas Lab &amp; DigiSkills (3 Months).</p>
+                </div>
+              </article>
+
+              <article class="project-entry reveal-item">
+                <span class="project-index">03</span>
+                <div class="project-details">
+                  <h3>Graphic Design &amp; Motion Animation</h3>
+                  <p>Cohesive brand visuals, bespoke digital illustrations, and animated storytelling assets.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- View 4: About & Contact -->
+          <div class="view-pane" id="view-about">
+            <h2 class="section-heading">About &amp; Contact</h2>
+            <div class="about-meta-block">
+              <p class="location-line">
+                <span class="meta-name">Aiza Faiz</span>
+                <span class="meta-divider">/</span>
+                <span>Chakwal, Punjab, Pakistan (Thoha Bahadur, 48800)</span>
+              </p>
+
+              <div class="direct-contact-links" aria-label="Direct Contact Details">
+                <a href="tel:+923175572023" class="contact-link">+92 317 5572023</a>
+                <span class="meta-divider">/</span>
+                <a href="mailto:aizafaiz177@gmail.com" class="contact-link" id="email-link">aizafaiz177@gmail.com</a>
+              </div>
+            </div>
+
+            <form class="editorial-note-form" id="contact-form">
+              <div class="editorial-fields">
+                <input type="text" id="sender-name" placeholder="Your name" required />
+                <input type="text" id="sender-msg" placeholder="Write a quick note or project idea..." required />
+              </div>
+              <div class="form-footer-row">
+                <button type="submit" class="btn-primary">Send Note</button>
+                <span class="form-feedback" id="form-feedback" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+
+        </section>
+      </div>
+
+      <!-- Footer Links -->
+      <footer class="sheet-footer">
+        <div class="social-pills">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/aiza-faiz" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <a href="#hello" id="footer-home-link" class="social-pill" aria-label="Portfolio">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>Portfolio</span>
+          </a>
+        </div>
+
+        <button class="cycle-btn" id="btn-cycle-view" type="button" title="Next section" aria-label="Next section">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
